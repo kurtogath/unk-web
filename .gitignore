@@ -43,5 +43,7 @@ next-env.d.ts
 # sass
 .sass-cache
 
-# claude
+# asistentes de IA
 CLAUDE.md
+# lo genera `next dev` (Next 16.5+) y lo vuelve a crear si se borra
+/AGENTS.md
